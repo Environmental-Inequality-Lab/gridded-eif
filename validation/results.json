@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "generated_at": "2026-10-01T14:24:32+00:00",
-    "commit": "832ad6d468f22d1c5cf1434c5cbe8e3b06dfc014",
+    "generated_at": "2026-11-01T14:13:56+00:00",
+    "commit": "dbc7a507c85a633295e0bd06da88e95cc2ae2953",
     "commit_dirty": false,
     "pipeline_version": "1.0.0",
     "registry_version": "1.0.0",
     "contract_version": "1.1.0",
     "derived_version": "v1",
-    "python_version": "3.12.14",
-    "duckdb_version": "1.5.6",
+    "python_version": "3.12.15",
+    "duckdb_version": "2.0.0",
     "platform": "linux",
     "tiers_run": [
       0,
@@ -438,7 +438,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 2.0184007440000187,
+      "runtime_s": 2.4127331800000036,
       "error": null
     },
     {
@@ -895,7 +895,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 70.28889918599998,
+      "runtime_s": 121.199819723,
       "error": null
     },
     {
@@ -1273,7 +1273,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 33.48903810999997,
+      "runtime_s": 35.49018822400001,
       "error": null
     },
     {
@@ -1315,7 +1315,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 5.088418418000003,
+      "runtime_s": 7.983089694000029,
       "error": null
     },
     {
@@ -1391,7 +1391,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 0.0007215729999643372,
+      "runtime_s": 0.0005074669999771686,
       "error": null
     },
     {
@@ -1904,7 +1904,7 @@
         "WITH src AS (\n            SELECT grid_lon, grid_lat, sum(n_noise) AS pop\n            FROM read_parquet('<source file>') GROUP BY 1, 2\n        )\n        SELECT count(*)                                        AS cells,\n               sum(src.pop)                                    AS pop,\n               count(*) FILTER (WHERE x.geo_id IS NULL)        AS cells_missing,\n               coalesce(sum(src.pop) FILTER (WHERE x.geo_id IS NULL), 0) AS pop_missing\n        FROM src LEFT JOIN read_parquet('<crosswalk>') x USING (grid_lon, grid_lat)"
       ],
       "skipped_because": null,
-      "runtime_s": 31.999594618999993,
+      "runtime_s": 32.65554026900003,
       "error": null
     },
     {
@@ -2005,7 +2005,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 3.454623804999983,
+      "runtime_s": 10.335416412999962,
       "error": null
     },
     {
@@ -2111,7 +2111,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 0.5232807800000501,
+      "runtime_s": 0.25825069799998346,
       "error": null
     },
     {
@@ -2189,7 +2189,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 1.275251185000002,
+      "runtime_s": 44.366159928,
       "error": null
     },
     {
@@ -2276,7 +2276,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 0.8744365079999739,
+      "runtime_s": 0.3849805890000084,
       "error": null
     },
     {
@@ -2501,7 +2501,7 @@
       ],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 25.590741254999955,
+      "runtime_s": 18.514473452999994,
       "error": null
     },
     {
@@ -2549,7 +2549,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 26.997542398000007,
+      "runtime_s": 16.425629636999986,
       "error": null
     },
     {
@@ -2603,7 +2603,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 0.9115991549999762,
+      "runtime_s": 1.3333099609999977,
       "error": null
     }
   ]
