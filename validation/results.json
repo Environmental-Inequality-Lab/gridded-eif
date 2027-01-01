@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T04:11:44+00:00",
-    "commit": "d24b211a6c3c6f244a3f814314392708bbeb9274",
+    "generated_at": "2027-01-01T15:43:08+00:00",
+    "commit": "e564c15e4b44d4e09b4227e3cdca424c2eb5499f",
     "commit_dirty": false,
     "pipeline_version": "1.0.0",
     "registry_version": "1.0.0",
@@ -438,7 +438,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 0.9323096880000321,
+      "runtime_s": 1.7680527429999984,
       "error": null
     },
     {
@@ -895,7 +895,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 58.76411304700002,
+      "runtime_s": 30.939480715000002,
       "error": null
     },
     {
@@ -1273,7 +1273,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 20.464402683000003,
+      "runtime_s": 23.361966456999994,
       "error": null
     },
     {
@@ -1315,7 +1315,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 1.6177233159999673,
+      "runtime_s": 2.7399746380000067,
       "error": null
     },
     {
@@ -1391,7 +1391,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 0.0006095619999655355,
+      "runtime_s": 0.0004350460000068779,
       "error": null
     },
     {
@@ -1904,7 +1904,7 @@
         "WITH src AS (\n            SELECT grid_lon, grid_lat, sum(n_noise) AS pop\n            FROM read_parquet('<source file>') GROUP BY 1, 2\n        )\n        SELECT count(*)                                        AS cells,\n               sum(src.pop)                                    AS pop,\n               count(*) FILTER (WHERE x.geo_id IS NULL)        AS cells_missing,\n               coalesce(sum(src.pop) FILTER (WHERE x.geo_id IS NULL), 0) AS pop_missing\n        FROM src LEFT JOIN read_parquet('<crosswalk>') x USING (grid_lon, grid_lat)"
       ],
       "skipped_because": null,
-      "runtime_s": 29.20418583899999,
+      "runtime_s": 28.110814793000003,
       "error": null
     },
     {
@@ -2005,7 +2005,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 2.4509477519999336,
+      "runtime_s": 3.4325251969999897,
       "error": null
     },
     {
@@ -2111,7 +2111,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 0.591352612000037,
+      "runtime_s": 0.2966216099999883,
       "error": null
     },
     {
@@ -2189,7 +2189,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 30.072192105,
+      "runtime_s": 24.589907509,
       "error": null
     },
     {
@@ -2276,7 +2276,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 0.7106599229999802,
+      "runtime_s": 0.3759126029999891,
       "error": null
     },
     {
@@ -2501,7 +2501,7 @@
       ],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 21.234863656000016,
+      "runtime_s": 16.98333704700002,
       "error": null
     },
     {
@@ -2549,7 +2549,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 20.65819683699999,
+      "runtime_s": 15.873757049999995,
       "error": null
     },
     {
@@ -2603,7 +2603,7 @@
       "figures": [],
       "sql": [],
       "skipped_because": null,
-      "runtime_s": 0.7057998569999882,
+      "runtime_s": 0.7839040119999936,
       "error": null
     }
   ]
